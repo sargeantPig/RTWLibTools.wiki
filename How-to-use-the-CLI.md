@@ -26,3 +26,5 @@ The game should now be randomised, make sure to select the mod on the mod manage
 
 <img width="306" alt="image" src="https://github.com/sargeantPig/RTWLibTools/assets/16241051/d09d637c-eb38-400d-9880-db645f127576">
 
+
+Feel free to edit the templates in the template folder to change the seed. At a later a date when features are more fleshed out i'll describe how to use these templates in more detail.
