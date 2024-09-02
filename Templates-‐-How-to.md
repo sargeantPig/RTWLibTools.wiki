@@ -25,7 +25,7 @@ The tool reads this template line-by-line and executes each command in sequence.
 
 Below is a list of commands that are are currently implemented and can be used within templates.
 
-### Module - `randcmd`
+### Module - `randcmd` Randomiser Commands
 
 `setseed` {seed-to-use} | **Required** | Sets the seed for the randomiser to use. Takes one argument that is the user-defined seed.
 > `randcmd setseed -` > Designates that the seed itself should be randomly chosen.
